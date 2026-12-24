@@ -1,0 +1,59 @@
+MAINTENANCE_AGENCY_ID,HEADER_ID,TABLE_ID,DIRECTION,CODE,LABEL,VALID_FROM,VALID_TO
+FREEBIRD,F_23.02_X0010,F_23.02,X,0010,Gross carrying amount,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_X0020,F_23.02,X,0020,of which: Exposures with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_X0030,F_23.02,X,0030,Performing,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_X0040,F_23.02,X,0040,of which: Past due > 30 days <= 90 days,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_X0050,F_23.02,X,0050,of which: Exposures with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_X0060,F_23.02,X,0060,Non Performing,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_X0070,F_23.02,X,0070,of which: Exposures with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_X0080,F_23.02,X,0080,Unlikely to pay that are not past due or past due <= 90 days,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_X0090,F_23.02,X,0090,of which: Exposures with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_X0100,F_23.02,X,0100,Past due > 90 days,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_X0110,F_23.02,X,0110,of which: Exposures with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_X0120,F_23.02,X,0120,Past due > 90 days <= 180 days,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_X0130,F_23.02,X,0130,Past due > 180 days <= 1 year,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_X0140,F_23.02,X,0140,Past due > 1 years <= 2 years,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_X0150,F_23.02,X,0150,Past due > 2 years <= 5 years,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_X0160,F_23.02,X,0160,Past due > 5 years <= 7 years,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_X0170,F_23.02,X,0170,Past due > 7 years,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0010,F_23.02,Y,0010,Loans and advances,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0020,F_23.02,Y,0020,of which: Households,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0030,F_23.02,Y,0030,of which: Loans collateralised by residential immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0040,F_23.02,Y,0040,of which: Non-financial corporations - SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0050,F_23.02,Y,0050,of which: Commercial Real Estate (CRE) loans to SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0060,F_23.02,Y,0060,of which: Non-financial corporations - other than SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0070,F_23.02,Y,0070,of which: Commercial Real Estate (CRE) loans to NFCs other than SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0080,F_23.02,Y,0080,Loans and advances at cost or at amortised cost,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0090,F_23.02,Y,0090,of which: Households,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0100,F_23.02,Y,0100,of which: Loans collateralised by residential immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0110,F_23.02,Y,0110,of which: Non-financial corporations - SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0120,F_23.02,Y,0120,of which: Commercial Real Estate (CRE) loans to SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0130,F_23.02,Y,0130,of which: Non-financial corporations - other than SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0140,F_23.02,Y,0140,of which: Commercial Real Estate (CRE) loans to NFCs other than SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0150,F_23.02,Y,0150,Loans and advances in pre-litigation status,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0160,F_23.02,Y,0160,of which: Households,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0170,F_23.02,Y,0170,of which: Loans collateralised by residential immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0180,F_23.02,Y,0180,of which: Non-financial corporations - SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0190,F_23.02,Y,0190,of which: Commercial Real Estate (CRE) loans to SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0200,F_23.02,Y,0200,of which: Non-financial corporations - other than SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0210,F_23.02,Y,0210,of which: Commercial Real Estate (CRE) loans to NFCs other than SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0220,F_23.02,Y,0220,Loans and advances in litigation status,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0230,F_23.02,Y,0230,of which: Households,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0240,F_23.02,Y,0240,of which: Loans collateralised by residential immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0250,F_23.02,Y,0250,of which: Non-financial corporations - SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0260,F_23.02,Y,0260,of which: Commercial Real Estate (CRE) loans to SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0270,F_23.02,Y,0270,of which: Non-financial corporations - other than SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0280,F_23.02,Y,0280,of which: Commercial Real Estate (CRE) loans to NFCs other than SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0290,F_23.02,Y,0290,Unsecured loans and advances without guarantees,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0300,F_23.02,Y,0300,of which: Households,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0310,F_23.02,Y,0310,of which: Non-financial corporations - SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0320,F_23.02,Y,0320,of which: Commercial Real Estate (CRE) loans to SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0330,F_23.02,Y,0330,of which: Non-financial corporations - other than SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0340,F_23.02,Y,0340,of which: Commercial Real Estate (CRE) loans to NFCs other than SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0350,F_23.02,Y,0350,Loans and advances with an accumulated coverage ratio > 90%,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0360,F_23.02,Y,0360,of which: Households,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0370,F_23.02,Y,0370,of which: Loans collateralised by residential immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0380,F_23.02,Y,0380,of which: Non-financial corporations - SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0390,F_23.02,Y,0390,of which: Commercial Real Estate (CRE) loans to SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0400,F_23.02,Y,0400,of which: Non-financial corporations - other than SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_23.02_Y0410,F_23.02,Y,0410,of which: Commercial Real Estate (CRE) loans to NFCs other than SMEs,2026-03-01,9999-12-31
